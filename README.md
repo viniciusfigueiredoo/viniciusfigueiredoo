@@ -38,10 +38,9 @@ Apaixonado por **Inteligência Artificial, Visão Computacional, Desenvolvimento
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=viniciusfigueiredoo&show_icons=true&theme=dark&include_all_commits=true&count_private=true)
+![GitHub Stats](https://github-readme-stats-sigma-five.vercel.app/api?username=viniciusfigueiredoo&show_icons=true&theme=dark&include_all_commits=true&count_private=true)
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=viniciusfigueiredoo&layout=compact&langs_count=7&theme=dark)
-
+![Top Langs](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=viniciusfigueiredoo&layout=compact&langs_count=7&theme=dark)
 </div>
 
 ---
