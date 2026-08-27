@@ -1,4 +1,4 @@
-### Olá! Eu sou o Vinícius Figueiredo 👋
+### Olá! Eu sou Vinícius Figueiredo 👋
 
 Estudante de **Engenharia da Computação** no *IFPB – Campus Campina Grande*.
 Apaixonado por **Inteligência Artificial, Visão Computacional, Desenvolvimento Backend e Sistemas Embarcados** — gosto de construir soluções que unem software inteligente com hardware real.
@@ -49,7 +49,7 @@ Apaixonado por **Inteligência Artificial, Visão Computacional, Desenvolvimento
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Vinícius%20Almeida-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vinicius-almeida-85981a315/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Vinícius%20Almeida-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/viniciusfigueiredoo/)
 [![Gmail](https://img.shields.io/badge/Gmail-viniciusqalmeida96%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:viniciusqalmeida96@gmail.com)
 [![Instagram](https://img.shields.io/badge/Instagram-@viniciusalmeida1__-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/viniciusalmeida1_)
 
