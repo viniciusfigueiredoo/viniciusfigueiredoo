@@ -1,15 +1,15 @@
 ### Olá! Eu sou Vinícius Figueiredo 👋
 
 Estudante de **Engenharia da Computação** no *IFPB – Campus Campina Grande*.
-Apaixonado por **Inteligência Artificial, Visão Computacional, Desenvolvimento Backend e Sistemas Embarcados** — gosto de construir soluções que unem software inteligente com hardware real.
+Apaixonado por **Inteligência Artificial, Desenvolvimento Backend e Sistemas Embarcados** — gosto de construir soluções que unem software inteligente com hardware real.
 
 ---
 
 ## Sobre mim 🧠
 
 - 🎓 Estudante de **Engenharia da Computação** no IFPB
-- 🤖 Interessado em **IA, Visão Computacional e Machine Learning**
-- ⚙️ Desenvolvendo projetos com **Backend robusto e Sistemas Embarcados (ESP32 / Raspberry Pi)**
+- 🤖 Interessado em **IA e suas subáreas: Visão Computacional, Machine Learning, Deep Learning**
+- ⚙️ Desenvolvendo projetos com **Backend e Sistemas Embarcados (ESP32 / Raspberry Pi)**
 - 🚀 Construindo sistemas que combinam **dados, automação e modelos inteligentes**
 
 ---
